@@ -37,6 +37,7 @@
 - :new_moon: 提出新的 Code Review 规范，之前的规范过于局限于代码风格，对于语义部分的实现并没有详细检查
 - :new_moon: 新的 README，新的 README 应该是更加具有功能性，之前 README 的展示性过强了
 - :new_moon: 提出新的贡献规范，包括 wiki，issue，discussion，pr 等
+- :new_moon: 整理仓库结构，可以将多个仓库都放在同一个 group 下
 
 ## 代码修改
 > TODO: 将筛选出的 feature 罗列到此处。
